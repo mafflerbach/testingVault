@@ -1,0 +1,194 @@
+{
+  "main": {
+    "id": "3001581545d717fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "73fdca0d9b707b57",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f9f9be6bb99150a2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Fitness Quest/Dashboard.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "62dffcafb179127f",
+    "type": "split",
+    "children": [
+      {
+        "id": "5fe32b7c681139ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b8960d70e7b50d6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "eefd4d2a785c14bd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "9586c9f2a5049d6e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ab5f754db8962555",
+    "type": "split",
+    "children": [
+      {
+        "id": "f60b765a7f9d0a70",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "885943f351590acb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Fitness Quest/Dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Dashboard"
+            }
+          },
+          {
+            "id": "b9b8166c5964b251",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Fitness Quest/Dashboard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Dashboard"
+            }
+          },
+          {
+            "id": "15fc7a4a40461226",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "34d6c09f4a73800e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Fitness Quest/Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "f9f9be6bb99150a2",
+  "lastOpenFiles": [
+    "Fitness Quest/Daily Habits Complete 2.base",
+    "Fitness Quest/Dashboard.md",
+    "Fitness Quest/Body Metrics Tracker.md",
+    "Fitness Quest/Tracker Visualizations.md",
+    "Fitness Quest/Token Shop.md",
+    "Fitness Quest/Daily Logs/2025-10-18.md",
+    "Fitness Quest/Putzplan.md",
+    "Fitness Quest/Daily Habits & Quests.md",
+    "Fitness Quest/XP Guide.md",
+    "Fitness Quest/XP Milestone Tracker.md",
+    "Fitness Quest/Daily Logs/2025-10-17.md",
+    "Fitness Quest/Daily Logs/2025-10-16.md",
+    "Fitness Quest/Daily Logs/2025-10-14.md",
+    "Fitness Quest/Daily Logs/2025-10-15.md",
+    "Fitness Quest/Achievements.md",
+    "templates/Daily template HABITS (Templater).md",
+    "Fitness Quest/Daily Habits Complete.base",
+    "templates/Daily template WORK (Templater).md"
+  ]
+}
